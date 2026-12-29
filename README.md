@@ -1,7 +1,7 @@
 # YuKi
 
 樹神ゆき（こだま ゆき）です。「ゆき」は雪ではなく、樹の神の「こだま」です。
-絵を描いたり、Web で遊べる小さなものを作ったりしています。
+思いついたものを、プログラムで形にしています。ゲームの配信をしたり、絵を描いたりもします。
 
 [![紅葉の森に立つ YuKi とこだまたち](https://kodama-yuki.github.io/kodamacraft/images/og.png?v=2)](https://kodama-yuki.github.io/kodamacraft/)
 
