@@ -7,8 +7,9 @@
 
 ## 作ったもの
 
-- [kodamacraft](https://kodamacraft.pages.dev/)：樹の神の森のポートフォリオ。置いてある物を押すと、ページが開きます
-- [こだまの木](https://kodama-yuki.github.io/kodama-no-ki/)：ことばを入れると、そのことばの木が育つページ
+- [Nenrin](https://github.com/kodama-yuki/nenrin.nvim)：四季の森の朝と夜の色で作った、Neovim と WezTerm の配色テーマ
+- [eiro](https://github.com/kodama-yuki/eiro)：絵や写真から、Neovim と WezTerm の配色テーマを作るツール
+- [クリスマスカード](https://github.com/kodama-yuki/christmas-card)：箱を開けるとメッセージカードが出てくる、ページのテンプレート
 
 ## ほかの場所
 
