@@ -3,7 +3,14 @@
 樹神ゆき（こだま ゆき）です。「ゆき」は雪ではなく、樹の神の「こだま」です。
 思いついたものを、プログラムで形にしています。ゲームの配信をしたり、絵を描いたりもします。
 
-[![紅葉の森に立つ YuKi とこだまたち](https://kodamacraft.pages.dev/images/og.png)](https://kodamacraft.pages.dev/)
+<a href="https://kodamacraft.pages.dev/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kodama-yuki/kodama-yuki/main/images/yuki-dark-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/kodama-yuki/kodama-yuki/main/images/yuki-light-still.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kodama-yuki/kodama-yuki/main/images/yuki-dark.svg">
+    <img src="images/yuki-light.svg" width="100%" alt="小さな文字で描いた「YuKi」">
+  </picture>
+</a>
 
 ## 作ったもの
 
